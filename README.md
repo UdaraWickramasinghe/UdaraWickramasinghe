@@ -80,7 +80,7 @@ class Udara:
 | 🧪 **Chemibot** | AI-driven robot for managing lab chemicals (C++) |
 | 🧠 **QuizSpark** | Multimodal AI quiz generator from many content sources |
 
----
+
 
 ## 📊 GitHub stats
 
